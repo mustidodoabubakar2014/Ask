@@ -1,0 +1,8 @@
+color = input("Enter your favorite color: ").lower()
+
+if color == "red":
+    print("stop")
+elif color == "green":
+    print("GO")
+else:
+    print("unknown colour
